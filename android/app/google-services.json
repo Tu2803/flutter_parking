@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "322250382833",
+    "project_id": "parking-b1331",
+    "storage_bucket": "parking-b1331.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:322250382833:android:3695904338aaab12823850",
+        "android_client_info": {
+          "package_name": "com.example.flutter_web"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3VERpsz4X4pXlPjH-90Cn8oRUGQN5Qzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
